@@ -1,6 +1,6 @@
 # Analyse économique des centres de formation dans le football européen (2020-2025)
 
-Projet universitaire réalisé dans le cadre du PTUT 2.0 du BUT Science des Données.
+Projet universitaire réalisé dans le cadre du PTUT du BUT Science des Données.
 
 ## Description
 
